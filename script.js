@@ -97,7 +97,7 @@ function renderProducts(categoryFilter) {
             </div>
           </div>
           <div class="product-info">
-            <span class="product-card-category" style="font-size: 0.7rem; text-transform: uppercase; color: var(--accent-gold); letter-spacing: 0.15em; margin-bottom: 0.2rem; display: block;">${product.category}</span>
+            <span class="product-card-category" style="font-size: 0.7rem; text-transform: uppercase; color: var(--accent); letter-spacing: 0.15em; margin-bottom: 0.2rem; display: block;">${product.category}</span>
             <div class="product-meta">
               <h3 class="product-name">${product.name}</h3>
               <span class="product-price">$${product.price}</span>
